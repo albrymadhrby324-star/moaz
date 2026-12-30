@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2027 | معاذ & رنا ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- عنصر الأغنية -->
+  <audio id="bgMusic" src="Albumaty.Com_hmw_almrshdy_ashan_bhbk_-_alaywn_alhlwh_dy-_ma_amrw_mstfy.mp3" loop preload="auto"></audio>
+
+  <!-- زر الموسيقى العائم -->
+  <button id="musicBtn" class="music-btn" aria-label="تشغيل أو كتم الموسيقى" title=" حمو المرشدي- العيون الحلوة دي">
+    <span class="music-icon" id="musicIcon">♫</span>
+    <span class="music-label">  عشان بجبك</span>
+  </button>
+
+  <!-- شاشة البداية (الألعاب النارية) -->
+  <section id="hero" class="hero">
+    <canvas id="fireworksCanvas"></canvas>
+    <div class="hero-content">
+      <div class="year-badge">2027</div>
+      <h1 class="names-title">معاذ <span class="amp">&amp;</span> رنا</h1>
+      <p class="hero-subtitle">
+        كل سنة وإنتِ أحلى حاجة في حياتي، ويا رب 2027<br />
+        تكون كلها فرحة وأمان وحب ❤️✨
+      </p>
+      <button id="enterBtn" class="primary-btn">دوسي هنا 🙈</button>
+    </div>
+  </section>
+
+  <!-- المحتوى الرئيسي -->
+  <main id="mainContent" class="main-content hidden">
+
+    <!-- 1. قسم البحث -->
+    <section class="section search-section fade-in">
+      <div class="search-bar">
+        <span class="search-icon-circle">🔍</span>
+        <span class="search-text">أجمل حاجة دخلت بيها 2027</span>
+      </div>
+      <div class="search-result-pill">لقيناها ❤️</div>
+      <div class="welcome-name-box">
+        <div class="sparkles">✦ ❤️ ✦</div>
+        <h2 class="highlight-name">هي رنا نن عيوني</h2>
+      </div>
+    </section>
+
+    <!-- 2. رسائل الهدايا (كروت بتتفتح) -->
+    <section class="section gifts-section fade-in">
+      <h2 class="section-title">رسائل صغيرة من قلبي ليكي 💌</h2>
+      <div class="gifts-grid">
+        <div class="gift-card" data-msg="وجودك في حياتي هو أكتر حاجة مخلياني مطمئن ومبسوط كل يوم ❤️">
+          <div class="gift-front">
+            <div class="ribbon-v"></div>
+            <div class="ribbon-h"></div>
+            <div class="gift-icon-circle">🎁</div>
+          </div>
+          <div class="gift-back">
+            <p class="gift-msg"></p>
+          </div>
+        </div>
+
+        <div class="gift-card" data-msg="ضحكتك عندي بالدنيا كلها، وأحلى لحظة في يومي هي اللحظة اللي بشوفك فيها مبسوطة ومرتاحة 🥰">
+          <div class="gift-front">
+            <div class="ribbon-v"></div>
+            <div class="ribbon-h"></div>
+            <div class="gift-icon-circle">🎁</div>
+          </div>
+          <div class="gift-back">
+            <p class="gift-msg"></p>
+          </div>
+        </div>
+
+        <div class="gift-card" data-msg="لو الزمن رجع بيا ألف مرة، هختارك إنتِ تاني وتالت من غير لحظة تفكير... بحبك يا رنا ❤️">
+          <div class="gift-front">
+            <div class="ribbon-v"></div>
+            <div class="ribbon-h"></div>
+            <div class="gift-icon-circle">🎁</div>
+          </div>
+          <div class="gift-back">
+            <p class="gift-msg"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. عداد الوقت -->
+    <section class="section counter-section fade-in">
+      <h2 class="section-title">بقالنا مع بعض 🙈</h2>
+      <div class="counter-grid">
+        <div class="counter-card">
+          <span id="years" class="counter-num">0</span>
+          <span class="counter-label">السنوات</span>
+        </div>
+        <div class="counter-card">
+          <span id="months" class="counter-num">0</span>
+          <span class="counter-label">الأشهر</span>
+        </div>
+        <div class="counter-card">
+          <span id="days" class="counter-num">0</span>
+          <span class="counter-label">الأيام</span>
+        </div>
+        <div class="counter-card">
+          <span id="hours" class="counter-num">0</span>
+          <span class="counter-label">الساعات</span>
+        </div>
+        <div class="counter-card">
+          <span id="minutes" class="counter-num">0</span>
+          <span class="counter-label">الدقائق</span>
+        </div>
+        <div class="counter-card">
+          <span id="seconds" class="counter-num">0</span>
+          <span class="counter-label">الثواني</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. وعودي ليكي -->
+    <section class="section promises-section fade-in">
+      <h2 class="section-title">وعودي ليكي ❤️</h2>
+      <div class="promises-list">
+        <div class="promise-card">أوعدك أفضل جنبك وأكون سندك في كل وقت.</div>
+        <div class="promise-card">أوعدك أفضل أختارك كل يوم وأفضل أحاول أخلي أيامك أحلى.</div>
+        <div class="promise-card">أوعدك إن مهما كانت المسافات أو الظروف، قلبي دايماً معاكي وقريب منك.</div>
+      </div>
+    </section>
+
+    <!-- 5. معرض الصور (Slider) -->
+    <section class="section gallery-section fade-in">
+      <h2 class="section-title">الصور 😍</h2>
+      <div class="slider-wrapper">
+        <div class="slide-card">
+          <img id="sliderImage" src="1000211262.jpg" alt="ذكرياتنا" onerror="this.src='https://placehold.co/600x700/ffe4ec/d6336c?text=Image+Not+Found'" />
+          <div class="slide-caption">
+            <p id="sliderCaption" class="caption-ar">خطواتنا دايماً سوا ❤️</p>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <button id="prevBtn" class="circle-btn" aria-label="السابق">‹</button>
+          <span id="slideCounter" class="slide-counter">1 / 5</span>
+          <button id="nextBtn" class="circle-btn" aria-label="التالي">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. قسم الفيديوهات -->
+    <section class="section videos-section fade-in">
+      <h2 class="section-title">فيديوهاتنا 🎥❤️</h2>
+      <div class="videos-grid">
+        <div class="video-card">
+          <video controls preload="metadata" playsinline>
+            <source src="1000211269.mp4" type="video/mp4" />
+            متصفحك لا يدعم تشغيل الفيديو.
+          </video>
+        </div>
+        <div class="video-card">
+          <video controls preload="metadata" playsinline>
+            <source src="1000211266.mp4" type="video/mp4" />
+            متصفحك لا يدعم تشغيل الفيديو.
+          </video>
+        </div>
+        <div class="video-card">
+          <video controls preload="metadata" playsinline>
+            <source src="1000211267.mp4" type="video/mp4" />
+            متصفحك لا يدعم تشغيل الفيديو.
+          </video>
+        </div>
+        <div class="video-card">
+          <video controls preload="metadata" playsinline>
+            <source src="1000211268.mp4" type="video/mp4" />
+            متصفحك لا يدعم تشغيل الفيديو.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. الرسالة الختامية -->
+    <section class="section letter-section fade-in">
+      <div class="letter-card">
+        <div class="letter-badge">✦ 2027 ❤️ ✦</div>
+        <h2 class="letter-title">لأجمل واحدة في حياتي ❤️</h2>
+        <div class="letter-body">
+          <p>يا رنا... يمكن الكلام عمره ما هيكفي يوصف قد إيه وجودك معايا مخلّي الدنيا ليها طعم تاني، بس أنا بحبك أوي ومن كل قلبي.</p>
+          <p>فرحان ومبسوط أوي إني داخل السنة الجديدة 2027 بأحلى وأجمل وأحنّ واحدة عرفتها في حياتي كلها، وإنتِ بجد أجمل نعمة ربنا رزقني بيها.</p>
+          <p>يا رب تفضلي معايا دايماً ومنوّرة أيامي، وتفضل ضحكتك مالية حياتي، وكل سنة وإحنا سوا وأقرب لبعض أكتر وأكتر ❤️✨</p>
+        </div>
+        <div class="letter-signature">معاذ ❤️ رنا</div>
+      </div>
+      <button id="backTopBtn" class="back-btn">‹ رجوع</button>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
